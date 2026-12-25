@@ -18,6 +18,8 @@ flowchart LR
         end
     end
     IGW --> SG
+    EC2 ~~~ P[" "]:::hidden ~~~ Q[" "]:::hidden
+    classDef hidden fill:none,stroke:none,color:transparent
 ```
 
 - **Network:** a VPC with one public subnet, an internet gateway and a route table
